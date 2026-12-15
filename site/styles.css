@@ -52,7 +52,7 @@ section{padding:64px 0;border-top:1px solid var(--bd)}
 .hero{padding:72px 0 64px;border-top:0}
 .hero h1{max-width:20ch}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:12px;font:600 16px var(--sans);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .2s}
+.btn{max-width:100%;text-align:center;overflow-wrap:anywhere;padding-top:8px;padding-bottom:8px;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:12px;font:600 16px var(--sans);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .2s}
 .btn-primary{background:var(--blue);color:var(--tx-0)}
 .btn-primary:hover{background:#2323ff;color:var(--tx-0)}
 .btn-secondary{background:var(--bg-2);color:var(--tx-0);border-color:var(--bd)}
