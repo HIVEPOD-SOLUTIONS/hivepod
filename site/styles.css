@@ -104,3 +104,6 @@ footer p{margin:0 0 4px}
   .js .reveal.in{opacity:1;transform:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+.shots{display:flex;gap:12px;overflow-x:auto;padding-bottom:4px}
+.shots img{flex:none;width:200px;height:auto;border-radius:16px;border:1px solid var(--bd)}

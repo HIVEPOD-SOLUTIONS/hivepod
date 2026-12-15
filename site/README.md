@@ -39,8 +39,8 @@ Each is marked in the page with a dashed outline.
 
 - Hivepod logo and favicon (currently the word "Hivepod" with a blue square, and a matching favicon)
 - og-image 1200x630 (`og-image.png` is a simple text card to replace)
-- CAC registration number and type, registered address (footer)
-- Glassbox screenshot and Bluvfi app screenshots (none shown yet)
+- Registered address (footer, optional; the CAC number is already shown)
+- Glassbox screenshot (Bluvfi screenshots are taken from its Google Play listing)
 - X/Twitter and LinkedIn URLs, if wanted (removed from the contact section; add to `sameAs` in the JSON-LD)
 - Privacy notice: data retention period
 - Official Google Play badge artwork (a text button is used until then)
