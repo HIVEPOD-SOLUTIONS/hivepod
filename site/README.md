@@ -19,7 +19,7 @@ There is nothing to build. Deploy the `site/` folder as is.
 Any static host works (Cloudflare Pages, Netlify, Vercel, GitHub Pages). Set the publish directory to `site`, with no build command.
 
 - Netlify and Cloudflare Pages read `_headers` (HSTS, CSP, nosniff, referrer policy).
-- Vercel reads `vercel.json` (same headers, plus the www to apex redirect).
+- Vercel reads `vercel.json` (same headers). Set the www to apex redirect in the Vercel dashboard, not in the file, or it loops with the dashboard setting.
 - GitHub Pages cannot set headers. Put Cloudflare in front, or use another host.
 
 ## DNS
