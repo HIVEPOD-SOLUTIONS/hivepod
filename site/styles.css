@@ -109,3 +109,6 @@ footer p{margin:0 0 4px}
 .shots img{flex:none;width:200px;height:auto;border-radius:16px;border:1px solid var(--bd)}
 .shots-wide{scroll-snap-type:x mandatory}
 .shots-wide img{width:min(520px,85vw);border-radius:12px;scroll-snap-align:start}
+@media(min-width:1024px){.grid.three{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:768px) and (max-width:1023px){.grid.three{grid-template-columns:1fr 1fr}}
+.shots.wide img{width:260px}
