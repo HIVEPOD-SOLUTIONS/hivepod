@@ -112,3 +112,6 @@ footer p{margin:0 0 4px}
 @media(min-width:1024px){.grid.three{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:768px) and (max-width:1023px){.grid.three{grid-template-columns:1fr 1fr}}
 .shots.wide img{width:260px}
+.shots-grid{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:768px){.shots-grid{grid-template-columns:1fr 1fr}}
+.shots-grid img{width:100%;height:auto;border-radius:12px;border:1px solid var(--bd)}
